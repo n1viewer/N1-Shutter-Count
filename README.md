@@ -18,3 +18,6 @@ Public downloads and release notes will be posted here when available. This repo
 ## Support
 
 Contact support@n1viewer.com.
+
+
+Website: https://n1viewer.com/shutter-count/
