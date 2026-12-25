@@ -13,7 +13,14 @@ Supported methods and available counters vary by model. A shutter count is an in
 
 ## Downloads
 
-Public downloads and release notes will be posted here when available. This repository provides release information and application downloads, not application source code.
+Current website release: **4.18.24** for Windows and Android.
+
+- [Official download page](https://n1viewer.com/shutter-count/) — Windows installer, Windows portable edition and Android APK. The current compatibility catalogue lists 197 models from Canon, Nikon, Sony, Fujifilm, Pentax and Ricoh; consult the model-specific reading methods on that page.
+- [Microsoft Store — N1 Camera Shutter Count](https://apps.microsoft.com/detail/9NXRKT8VXMS4) — separate Windows Store edition.
+
+The website editions offer one successful free reading per device. Reading allowances and paid licensing differ between the website and Store editions. The official website provides current prices and compatibility details.
+
+This repository provides release information and links to official downloads, not application source code.
 
 ## Support
 
